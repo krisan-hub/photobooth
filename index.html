@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korean Photo Booth</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>🎀 Photo Booth</h1>
+    <div class="booth"> <video id="video" autoplay playsinline></video> <canvas id="canvas"></canvas>
+        <div id="countdown"></div>
+    </div>
+    <div class="filters"> <button onclick="setFilter('none')">Normal</button> <button
+            onclick="setFilter('grayscale(100%)')">B&W</button> <button
+            onclick="setFilter('sepia(100%)')">Sepia</button> <button
+            onclick="setFilter('brightness(120%)')">Bright</button> </div>
+    <div class="controls"> <button id="startBtn">Start Camera</button> <button id="startBoothBtn">Start</button> <button
+            id="downloadBtn">Download</button> </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
